@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valkyrie Streets</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-wrap" aria-label="Valkyrie Streets game">
+        <canvas id="game" width="960" height="540"></canvas>
+        <div id="overlay" class="overlay">
+          <h1>Valkyrie Streets</h1>
+          <p>Fight through three districts, defeat each level boss, and keep Nova standing.</p>
+          <button id="startBtn" type="button">Start Game</button>
+        </div>
+        <div class="touch-controls" aria-label="Touch controls">
+          <div class="touch-pad" aria-label="Move">
+            <button class="touch-btn" type="button" data-touch-key="w" aria-label="Move up">↑</button>
+            <div>
+              <button class="touch-btn" type="button" data-touch-key="a" aria-label="Move left">←</button>
+              <button class="touch-btn" type="button" data-touch-key="s" aria-label="Move down">↓</button>
+              <button class="touch-btn" type="button" data-touch-key="d" aria-label="Move right">→</button>
+            </div>
+          </div>
+          <div class="touch-actions" aria-label="Actions">
+            <button class="touch-btn action" type="button" data-touch-action="strike" aria-label="Strike">Hit</button>
+            <button class="touch-btn action" type="button" data-touch-action="dash" aria-label="Dash">Dash</button>
+            <button class="touch-btn action strong" type="button" data-touch-action="kick" aria-label="Power kick">Kick</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="panel" aria-label="Game controls and status">
+        <div>
+          <h2>Mission</h2>
+          <p id="mission">Press Start Game to begin.</p>
+        </div>
+        <div class="stats">
+          <div>
+            <span>Level</span>
+            <strong id="levelText">1</strong>
+          </div>
+          <div>
+            <span>Score</span>
+            <strong id="scoreText">0</strong>
+          </div>
+          <div>
+            <span>Enemies</span>
+            <strong id="enemyText">0</strong>
+          </div>
+        </div>
+        <div class="meter">
+          <label for="healthFill">Health</label>
+          <div><span id="healthFill"></span></div>
+        </div>
+        <div class="meter stamina">
+          <label for="staminaFill">Stamina</label>
+          <div><span id="staminaFill"></span></div>
+        </div>
+        <ul class="controls">
+          <li><kbd>WASD</kbd> or <kbd>Arrows</kbd> Move</li>
+          <li><kbd>J</kbd> Strike</li>
+          <li><kbd>K</kbd> Dash</li>
+          <li><kbd>L</kbd> Power Kick</li>
+          <li><kbd>P</kbd> Pause</li>
+          <li><kbd>Touch</kbd> Phone controls</li>
+        </ul>
+      </aside>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
